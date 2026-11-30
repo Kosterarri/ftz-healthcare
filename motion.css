@@ -1,0 +1,23 @@
+/* All movement uses transforms and opacity. Layout remains stable. */
+.reading-progress{position:fixed;z-index:60;inset:0 0 auto;height:4px;background:var(--orange);transform:scaleX(0);transform-origin:left;pointer-events:none}
+.nav{position:fixed}
+.motion-ready .motion-item{opacity:0;transform:translate3d(0,32px,0);transition:opacity .7s var(--curve),transform .7s var(--curve),background-color .3s var(--curve);transition-delay:var(--entrance-delay,0ms)}
+.motion-ready .motion-item.is-visible{opacity:1;transform:translate3d(0,0,0)}
+.motion-ready .service-card.is-visible:hover{transform:translateY(-4px);transition-delay:0ms}
+.motion-ready .motion-item:focus-within{opacity:1;transform:none;transition-delay:0ms}
+.scanner{transform:scale(1.025)}
+.motion-ready .motion-motif i{opacity:0;transform:translate3d(var(--leaf-x),var(--leaf-y),0) rotate(var(--leaf-angle)) scale(.88);transition:opacity .8s var(--curve),transform 1s var(--curve);transition-delay:var(--entrance-delay,0ms)}
+.motion-ready .motion-motif.is-visible i{opacity:1;transform:translate3d(0,0,0) rotate(0) scale(1)}
+.motion-ready .motion-motif>span{opacity:0;transform:scale(.92);transition:opacity .7s var(--curve) .3s,transform .7s var(--curve) .3s}
+.motion-ready .motion-motif.is-visible>span{opacity:1;transform:scale(1)}
+.step-number{position:relative}
+.step-number:after{content:'';position:absolute;bottom:12px;left:0;right:0;height:2px;background:var(--orange);transform:scaleX(0);transform-origin:left;transition:transform .6s var(--curve)}
+.step-current .step-number:after{transform:scaleX(1)}
+.step-number>span{opacity:.45;transform:translate3d(-4px,4px,0);transition:opacity .5s var(--curve),transform .5s var(--curve)}
+.step-current .step-number>span{opacity:1;transform:none}
+.primary>span,.service-card a>span,.nav-cta>span{display:inline-block;transition:transform .5s var(--curve)}
+.primary:hover>span,.service-card a:hover>span,.nav-cta:hover>span{transform:translate3d(2px,-2px,0)}
+.faq-list details[open] p{animation:answer-in .5s var(--curve) both}
+@keyframes answer-in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.reading-progress{display:none}.motion-ready .motion-item,.motion-ready .motion-motif i,.motion-ready .motion-motif>span,.scanner,.visual-card,.tagline-symbol{opacity:1!important;transform:none!important}.step-number:after{display:none}.step-number>span{opacity:1;transform:none}.word-reveal .word{opacity:1!important}}
+@media print{.reading-progress{display:none}.nav{position:absolute}.motion-ready .motion-item,.motion-ready .motion-motif i,.motion-ready .motion-motif>span,.scanner,.visual-card,.tagline-symbol{opacity:1!important;transform:none!important}.word-reveal .word{opacity:1!important}}
