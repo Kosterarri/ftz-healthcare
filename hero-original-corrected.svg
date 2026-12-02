@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="840" viewBox="0 0 720 840" fill="none"><title>Медицинская техника — иллюстрация ФТЗ</title>
+<defs><filter id="shadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="16"/></filter><filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="16" stdDeviation="20" flood-color="#234b58" flood-opacity=".12"/></filter><clipPath id="room"><rect width="720" height="840" rx="24"/></clipPath></defs>
+<g clip-path="url(#room)"><path fill="#eaf1f2" d="M0 0h720v840H0z"/><path fill="#dbe7e9" d="M490 0h230v600l-230-90z"/><path fill="#f7fafa" d="M0 605 490 510l230 90v240H0z"/><path d="M490 0v510M0 605l490-95 230 90" stroke="#c6d7da"/><path d="M560 80h160M560 120h160M560 160h160" stroke="#c4d8dc" stroke-width="2"/><path d="M40 620 720 685M0 715l720 64M130 840l390-320M430 840l190-280" stroke="#dfE9eb"/>
+<g opacity=".65"><path d="M100 110V72h38v10q0 28-28 28z" fill="#b3cbd0"/><path d="M148 72h10q28 0 28 28v10h-10q-28 0-28-28z" fill="#b3cbd0"/><path d="M100 120h10q28 0 28 28v10h-10q-28 0-28-28z" fill="#b3cbd0"/><path d="M148 158v-10q0-28 28-28h10v10q0 28-28 28z" fill="#ff6b0b"/></g>
+<ellipse cx="365" cy="630" rx="250" ry="42" fill="#71949f" opacity=".22" filter="url(#shadow)"/>
+<g filter="url(#soft)"><path d="m217 566 49-22 233 8 35 52-55 32-245-14z" fill="#a6bec5"/><path d="m234 594 241 8 4 34-245-14z" fill="#cadbdf"/><path d="M266 544 292 242q3-52 59-62l72-9q61-8 87 46l32 286q5 51-43 63l-220 13z" fill="#adc7ce"/><path d="M174 491V308c0-83 63-144 145-144h19c86 0 150 65 150 149v173c0 54-27 83-76 83H253c-53 0-79-27-79-78z" fill="#f9fcfc"/><path d="M190 489V307c0-74 56-127 129-127h18c78 0 135 57 135 133v172c0 44-20 68-61 68H254c-44 0-64-21-64-64z" fill="#eef4f5"/><ellipse cx="334" cy="349" rx="115" ry="138" fill="#bed3d9"/><ellipse cx="334" cy="349" rx="100" ry="123" fill="#247485"/><ellipse cx="339" cy="351" rx="86" ry="108" fill="#073b4d"/><ellipse cx="353" cy="350" rx="65" ry="96" fill="#052a39"/><path d="M314 251c-33 16-54 51-54 95 0 46 22 85 56 102" stroke="#79bdc9" stroke-width="4"/><path d="M340 242c-46 0-84 49-84 109" stroke="#dcf2f5" stroke-width="3"/><path d="M263 498h147" stroke="#c6d8dd" stroke-width="2"/><rect x="298" y="188" width="60" height="8" rx="4" fill="#d3e2e5"/>
+<rect x="407" y="307" width="36" height="57" rx="6" fill="#d6e5e8"/><rect x="412" y="313" width="26" height="34" rx="3" fill="#0b4658"/><path d="M417 335h5l3-9 4 14 3-8h2" stroke="#7fc6cc" stroke-width="1.5"/><circle cx="419" cy="355" r="3" fill="#ff6b0b"/><circle cx="431" cy="355" r="3" fill="#6ca1ae"/>
+<rect x="221" y="477" width="24" height="5" rx="2.5" fill="#ff6b0b"/>
+<!-- Patient table: aligned with the bore and extending towards the viewer. -->
+<g id="patient-table" transform="matrix(1 0 0 0.85 0 62.55)">
+<path d="M143 549 218 572 252 547 252 620 218 645 143 622Z" fill="#9bb9c3"/>
+<path d="M143 549 218 572V645L143 622Z" fill="#d2e1e5"/>
+<path d="M130 631 218 658 267 628 251 618 218 641 145 619Z" fill="#6d929e"/>
+<path d="M130 631 218 658V669L130 642Z" fill="#b9cfd5"/>
+<path d="M218 658 267 628V639L218 669Z" fill="#8baab5"/>
+<path d="M302 418 389 436 217 565 105 530Z" fill="#fff"/>
+<path d="M105 530 217 565V578L105 543Z" fill="#cadbdf"/>
+<path d="M217 565 389 436V449L217 578Z" fill="#9fbec8"/>
+<path d="M311 405 374 419Q378 420 375 425L214 544Q211 547 206 545L122 519Q118 517 122 513L305 407Q308 405 311 405Z" fill="#163f4d"/>
+<path d="M122 513 206 539Q211 541 214 538L375 419V425L214 544Q211 547 206 545L122 519Q119 518 122 513Z" fill="#0c3341"/>
+<path d="M311 405 374 419 214 538Q211 541 206 539L122 513 305 407Q308 405 311 405Z" fill="#34606e"/>
+<path d="M310 409 367 422 212 535 129 511Z" fill="#244c5b"/>
+</g>
+<path d="m394 219 13 4" stroke="#9fbac3" stroke-width="2"/>
+</g><g><path d="M564 336h73v132h-73z" fill="#d0e0e4"/><path d="m570 344 78-8v129l-78 9z" fill="#e9f1f3"/><path d="m559 464 98-5v11l-98 7z" fill="#9ab7c1"/><path d="M607 468v88" stroke="#8eaebb" stroke-width="7"/><path d="m576 566 31-10 31 7" stroke="#8eaebb" stroke-width="5"/><rect x="571" y="347" width="63" height="45" rx="3" fill="#0b3c4c"/><path d="m577 372 10-2 5-10 6 20 6-12 9-2 14 1" stroke="#69b6be" stroke-width="2"/><path d="m576 412 48-3M576 424l48-3M576 436l30-2" stroke="#a4bec8" stroke-width="3"/><circle cx="620" cy="448" r="4" fill="#ff6b0b"/></g>
+<path d="M632 90v64h-16q-48 0-48-48V90z" fill="#96b7c0" opacity=".5"/><path d="M644 90h64v16q0 48-48 48h-16z" fill="#4d8c9b" opacity=".4"/><path d="M568 166h16q48 0 48 48v16h-16q-48 0-48-48z" fill="#94b9c4" opacity=".5"/><path d="M644 230v-16q0-48 48-48h16v16q0 48-48 48z" fill="#ff6b0b"/>
+</g></svg>
